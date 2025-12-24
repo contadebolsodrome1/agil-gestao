@@ -1,0 +1,31 @@
+project_id = "ctfrnaajdzaoghkhvomg"
+
+[functions.asaas-test-connection]
+verify_jwt = false
+
+[functions.asaas-webhook]
+verify_jwt = false
+
+[functions.asaas-get-dashboard]
+verify_jwt = false
+
+[functions.tenant-save-asaas-config]
+verify_jwt = false
+
+[functions.get-table-schema]
+verify_jwt = true
+
+[functions.get-table-data]
+verify_jwt = true
+
+[functions.update-table-data]
+verify_jwt = true
+
+[functions.list-database-tables]
+verify_jwt = true
+
+[functions.admin-create-user]
+verify_jwt = true
+
+[functions.admin-update-user]
+verify_jwt = true
